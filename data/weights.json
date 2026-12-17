@@ -1,4 +1,55 @@
 {
+ "1078": {
+  "name": "妮夏",
+  "main": {
+   "critbase": 1.0,
+   "critdamagebase": 1.0,
+   "atkup": 0.8,
+   "damageuppsychebase": 0.7,
+   "damageuppsychicallybase": 0.7
+  },
+  "sub": {
+   "critbase": 1.0,
+   "critdamagebase": 1.0,
+   "atkadd": 0.25,
+   "atkup": 0.45,
+   "magbase": 0.2,
+   "damageupgeneralbase": 0.7
+  },
+  "highlight": [
+   "critbase",
+   "critdamagebase",
+   "atkadd",
+   "atkup",
+   "damageupgeneralbase",
+   "damageuppsychebase",
+   "damageuppsychicallybase"
+  ]
+ },
+ "1074": {
+  "name": "Exe",
+  "main": {
+   "critbase": 1.0,
+   "critdamagebase": 1.0,
+   "atkup": 0.8,
+   "damageupchaosbase": 1.0
+  },
+  "sub": {
+   "critbase": 1.0,
+   "critdamagebase": 1.0,
+   "atkadd": 0.35,
+   "atkup": 0.65,
+   "damageupgeneralbase": 0.75
+  },
+  "highlight": [
+   "critbase",
+   "critdamagebase",
+   "atkadd",
+   "atkup",
+   "damageupgeneralbase",
+   "damageupchaosbase"
+  ]
+ },
  "1090": {
   "name": "曳尔沐",
   "main": {
